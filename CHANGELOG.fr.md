@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0be804d3688664cdd41a08f3ec554a05bd98cfa209091488a44a1d7fd4ca7374 -->
+<!-- phil-dev source-sha256=ca598dbfcdea9af3b51df430f67cb2f998bf67d1ed0ed0206051372dfc69b575 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/elearning-packages` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-29
+
+### Modifié
+
+- `ActivityTree` et une nouvelle tentative sur un groupe d'activités prennent un temps proportionnel au nombre
+  d'activités : chaque activité lue déplaçait toutes celles qui attendaient, et un gros cours s'ouvrait lentement.
 
 ## 0.3.0-alpha - 2026-12-26
 
